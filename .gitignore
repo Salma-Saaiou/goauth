@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+
+# Environment variables
+.env
+
+# Go build
+/bin/
+/obj/
+/*.exe
+/*.log
+
+# Node modules (if any)
+node_modules/
